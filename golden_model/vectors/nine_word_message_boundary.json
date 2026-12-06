@@ -1,0 +1,63 @@
+{
+  "name": "nine_word_message_boundary",
+  "messages": [
+    [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  ],
+  "expected_packet_lengths": [
+    4,
+    4,
+    1
+  ],
+  "expected_message_last": [
+    false,
+    false,
+    true
+  ],
+  "expected_frames": [
+    [
+      8388608,
+      16,
+      17,
+      18,
+      19,
+      11955
+    ],
+    [
+      25165824,
+      20,
+      21,
+      22,
+      23,
+      1591
+    ],
+    [
+      36700160,
+      24,
+      0,
+      0,
+      0,
+      30336
+    ]
+  ],
+  "expected_delivered": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "name": "npu0_to_npu1_reliable_transfer",
+  "cycles_after_start": 111,
+  "npu0_output": [
+    [
+      3,
+      4,
+      2,
+      5
+    ],
+    [
+      1,
+      6,
+      3,
+      3
+    ],
+    [
+      1,
+      3,
+      3,
+      3
+    ],
+    [
+      3,
+      1,
+      2,
+      5
+    ]
+  ],
+  "expected_npu1_output": [
+    [
+      5,
+      9,
+      12,
+      15
+    ],
+    [
+      4,
+      9,
+      11,
+      10
+    ],
+    [
+      4,
+      6,
+      8,
+      10
+    ],
+    [
+      5,
+      6,
+      9,
+      15
+    ]
+  ],
+  "actual_npu1_output": [
+    [
+      5,
+      9,
+      12,
+      15
+    ],
+    [
+      4,
+      9,
+      11,
+      10
+    ],
+    [
+      4,
+      6,
+      8,
+      10
+    ],
+    [
+      5,
+      6,
+      9,
+      15
+    ]
+  ],
+  "tx_packets_accepted": 4,
+  "tx_frame_attempts": 4,
+  "tx_retransmissions": 0,
+  "rx_packets_accepted": 4,
+  "rx_duplicates_suppressed": 0,
+  "rx_crc_errors": 0,
+  "rx_delivered_words": 16
+}

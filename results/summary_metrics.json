@@ -1,0 +1,24 @@
+{
+  "simulation_scope": "Digital RTL simulation only; no real-chip seconds, frequency, power, area, or manufactured performance.",
+  "link_cases": 127,
+  "directed_cases": 7,
+  "randomized_cases": 120,
+  "total_words_delivered": 6138,
+  "total_packets": 1687,
+  "total_frame_attempts": 1968,
+  "total_retransmissions": 281,
+  "total_duplicates_suppressed": 141,
+  "total_crc_errors_injected": 97,
+  "total_invalid_headers": 0,
+  "total_simulated_cycles": 31770,
+  "total_link_stall_cycles": 3030,
+  "total_output_stall_cycles": 2539,
+  "randomized_average_words_per_simulated_cycle": 0.17609630982455277,
+  "dual_npu": {
+    "outputs_checked": 16,
+    "packets": 4,
+    "retransmissions": 0,
+    "crc_errors": 0,
+    "cycles_after_start": 111
+  }
+}

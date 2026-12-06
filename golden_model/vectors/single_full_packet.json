@@ -1,0 +1,37 @@
+{
+  "name": "single_full_packet",
+  "messages": [
+    [
+      287454020,
+      4294967294,
+      0,
+      1
+    ]
+  ],
+  "expected_packets": [
+    {
+      "sequence": 0,
+      "payload": [
+        287454020,
+        4294967294,
+        0,
+        1
+      ],
+      "message_last": true,
+      "frame": [
+        9437184,
+        287454020,
+        4294967294,
+        0,
+        1,
+        27425
+      ]
+    }
+  ],
+  "expected_delivered": [
+    287454020,
+    4294967294,
+    0,
+    1
+  ]
+}

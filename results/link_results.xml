@@ -1,0 +1,11 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="20261206" />
+    <testcase name="clean_packet_and_boundary_tests" classname="link_cocotb_tests" file="/Users/sarah/Documents/kimi/tasks/2026-11-30/17-11-04-8e78c88c/mini-npu-chiplet-link/verification/link_cocotb_tests.py" lineno="347" time="0.010778188705444336" sim_time_ns="660.0" ratio_time="61234.77868471697" />
+    <testcase name="directed_fault_recovery_test" classname="link_cocotb_tests" file="/Users/sarah/Documents/kimi/tasks/2026-11-30/17-11-04-8e78c88c/mini-npu-chiplet-link/verification/link_cocotb_tests.py" lineno="356" time="0.017944812774658203" sim_time_ns="1290.0" ratio_time="71887.06932745197" />
+    <testcase name="backpressure_and_delayed_ack_test" classname="link_cocotb_tests" file="/Users/sarah/Documents/kimi/tasks/2026-11-30/17-11-04-8e78c88c/mini-npu-chiplet-link/verification/link_cocotb_tests.py" lineno="374" time="0.009904861450195312" sim_time_ns="620.0" ratio_time="62595.52474484884" />
+    <testcase name="ai_style_traffic_test" classname="link_cocotb_tests" file="/Users/sarah/Documents/kimi/tasks/2026-11-30/17-11-04-8e78c88c/mini-npu-chiplet-link/verification/link_cocotb_tests.py" lineno="391" time="0.05499100685119629" sim_time_ns="2999.9999999999995" ratio_time="54554.37482928605" />
+    <testcase name="heavy_burst_and_sequence_wrap_test" classname="link_cocotb_tests" file="/Users/sarah/Documents/kimi/tasks/2026-11-30/17-11-04-8e78c88c/mini-npu-chiplet-link/verification/link_cocotb_tests.py" lineno="404" time="1.03041410446167" sim_time_ns="34950.0" ratio_time="33918.40217313339" />
+    <testcase name="deterministic_random_fault_regression" classname="link_cocotb_tests" file="/Users/sarah/Documents/kimi/tasks/2026-11-30/17-11-04-8e78c88c/mini-npu-chiplet-link/verification/link_cocotb_tests.py" lineno="422" time="7.0217368602752686" sim_time_ns="279720.0" ratio_time="39836.29770897372" />
+  </testsuite>
+</testsuites>

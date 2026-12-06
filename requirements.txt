@@ -1,0 +1,2 @@
+# The golden model and result scripts use only the Python 3 standard library.
+# RTL simulation additionally requires Verilator and requirements-verification.txt.

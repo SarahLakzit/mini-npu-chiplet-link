@@ -1,0 +1,32 @@
+PROJECT 2 FINAL PRESERVATION AUDIT
+Sun Dec  6 11:59:32 EST 2026
+
+== Project 1 copied files (byte-identical) ==
+IDENTICAL rtl/mac_pe.sv
+IDENTICAL rtl/systolic_array.sv
+IDENTICAL rtl/mini_npu_top.sv
+IDENTICAL golden_model/matmul.py
+
+== Tracked file counts ==
+      49
+
+== Key metrics ==
+  "total_words_delivered": 6138,
+  "total_packets": 1687,
+  "total_duplicates_suppressed": 141,
+  "total_crc_errors_injected": 97,
+  "randomized_average_words_per_simulated_cycle": 0.17609630982455277,
+    "packets": 4,
+    "crc_errors": 0,
+
+== SHA-256 of key evidence ==
+111a7024ce530da2490bc31f7c2f1a223633932ed6135053650c0ba9e2ccf688  results/link_results.xml
+5a1a8b4e7343dd1477ba0efc3684c4f57c7a0d60ee25beefac9081ea0230592b  results/dual_npu_results.xml
+d0bf981bee68d39cda8c7db56729c0e8a2a85fad1143bbde00673866d0a2aa5f  results/link_metrics.csv
+24bb3138f2ea347d23b33f31e0c1c3e3b23c2ddaaeca0fe590b010a634dddd1b  results/summary_metrics.json
+b403f98b3e222debc0ca5ba10989e924280e4fe2cea4025ab87bdb352a74aea3  results/dual_npu_metrics.json
+94c7822938f744b7f16482a631b708efa8b0f73ddad6c3d7b4e7957a0c1b9fcb  results/link_random_seeds.json
+77e143f4db5003999f2fb3d61f6d779da7150d277057bd7b7e18bb08b13f4686  results/final_regression.txt
+991214d98c84407729c01dbd380056358f09e81bc1f92a8fd6733c09bce1d441  docs/final_report.pdf
+361225a9e476b43c94e92e8d2c86f114236154a4120ff31d8b61ce0bae1211ac  README.md
+5a15e63b77cef04d69b0c9415b46259c467538fc5191dd1f34cd8123da4ed2bd  docs/final_report.md

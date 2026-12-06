@@ -1,0 +1,4 @@
+workload,messages,total_words,packets,max_words_per_message,assumption
+KV-cache style,4,36,9,16,"Small deterministic stand-in for saved attention state; no model weights or dataset."
+Mixture-of-Experts style,5,32,8,12,"Small deterministic bursts tagged by selected expert; routing counts are illustrative."
+Heavy burst,8,28,8,8,"Alternating short and medium messages to stress buffers and backpressure."
