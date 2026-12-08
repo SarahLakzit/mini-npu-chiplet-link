@@ -1,5 +1,10 @@
 # Mini-NPU Chiplet Link
 
+## 🎬 Demo Video
+
+▶ **Watch the 1-minute video intro (Chinese narration):** [YouTube — How two AI chips talk reliably | Chiplet link open-source project](https://youtu.be/2NCEtjtBeG4)
+
+
 A tested, UCIe-inspired reliable digital link that lets two Project 1 Mini-NPUs exchange packetized AI data **without loss, duplication, corruption, or reordering**.
 
 **Result:** the SystemVerilog link passed directed fault tests, **120 deterministic randomized fault cases**, AI-style KV-cache and Mixture-of-Experts traffic, and an end-to-end test in which NPU0’s exact 4×4 result drove NPU1 through the link.
